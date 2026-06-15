@@ -1,0 +1,11 @@
+{
+    "nombre": "exp_02_v2_mas_steps",
+    "total_timesteps": 1000000,
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 128,
+    "policy": "MlpPolicy",
+    "normalizacion": "si",
+    "seed": 42,
+    "resumen": "1 bloqueadora vs jammer fin"
+}

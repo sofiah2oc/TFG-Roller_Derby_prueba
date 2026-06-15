@@ -1,0 +1,11 @@
+{
+    "nombre": "exp_01_v1",
+    "total_timesteps": 300000,
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 64,
+    "policy": "MlpPolicy",
+    "normalizacion": "si",
+    "seed": 42,
+    "resumen": "agente dando una vuelta a la pista"
+}

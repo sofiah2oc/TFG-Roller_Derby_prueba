@@ -1,0 +1,11 @@
+{
+    "nombre": "exp_04_sin_echar",
+    "total_timesteps": 2300000,
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 128,
+    "policy": "MlpPolicy",
+    "normalizacion": "si",
+    "seed": 42,
+    "resumen": "3 bloqueadorras vs jammer, m\u00c3\u00a1s steps"
+}

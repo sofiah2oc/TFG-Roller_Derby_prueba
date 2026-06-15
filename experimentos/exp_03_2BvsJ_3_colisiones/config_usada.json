@@ -1,0 +1,11 @@
+{
+    "nombre": "exp_03_2BvsJ_3_colisiones",
+    "total_timesteps": 1500000,
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 128,
+    "policy": "MlpPolicy",
+    "normalizacion": "si",
+    "seed": 42,
+    "resumen": "2 bloqueadorras vs jammer"
+}
